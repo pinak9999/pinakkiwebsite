@@ -1,0 +1,6 @@
+{
+  "name": "Neelu Vora Fashion",
+  "description": "Premium Indian fashion e-commerce store based in Nallasopara, India, specializing in sarees and jewellery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

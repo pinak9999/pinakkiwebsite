@@ -1,0 +1,7 @@
+User-agent: *
+Disallow: /admin
+Disallow: /api
+Disallow: /checkout
+Allow: /
+
+Sitemap: https://neeluvorafashion.com/sitemap.xml
